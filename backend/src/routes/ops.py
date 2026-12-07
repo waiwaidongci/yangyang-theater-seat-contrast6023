@@ -8,6 +8,7 @@ from src.domain import contract, decision
 from src.enums import Role
 from src.models import audit
 from src.principal import require
+from src.schemas.walkthrough import workflow_block
 
 
 router = APIRouter(tags=["Operations"])
@@ -30,6 +31,7 @@ def workflow():
         "observation": contract.Observation.model_json_schema(),
         "parameters": contract.Parameters.model_json_schema(),
         "handoff_rule": decision.RULE,
+        "walkthrough": workflow_block(),
     }
 
 

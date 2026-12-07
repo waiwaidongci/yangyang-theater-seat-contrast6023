@@ -1,0 +1,299 @@
+{
+  "run": "19cae333",
+  "base_url": "http://127.0.0.1:19276",
+  "total": 58,
+  "passed": 58,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "anonymous sessions list rejected 401",
+      "ok": true,
+      "detail": "401"
+    },
+    {
+      "name": "three demo roles can log in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "workflow advertises walkthrough contract",
+      "ok": true,
+      "detail": "0.05"
+    },
+    {
+      "name": "second-shift analyst seeded and logged in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "create budget session A 201",
+      "ok": true,
+      "detail": "{\"id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"name\":\"e2e-wt-A-19cae333\",\"alpha_budget\":0.05,\"alpha_per_test\":null,\"planned_batches\":null,\"alpha_consumed\":0.0,\"alpha_remaining\":0.05,\"status\":\"open\",\"request_key\":null,\"created_at\":\"2026-12-07T01:53:07.093148+00:00\",\"closed_at\":null,\"inspection_count\":"
+    },
+    {
+      "name": "session A starts with full remaining budget",
+      "ok": true,
+      "detail": "{\"id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"name\":\"e2e-wt-A-19cae333\",\"alpha_budget\":0.05,\"alpha_per_test\":null,\"planned_batches\":null,\"alpha_consumed\":0.0,\"alpha_remaining\":0.05,\"status\":\"open\",\"re"
+    },
+    {
+      "name": "budget above 5% rejected 422",
+      "ok": true,
+      "detail": "422"
+    },
+    {
+      "name": "unseal with unknown session/batch -> 404 (budget/batch must exist first)",
+      "ok": true,
+      "detail": "{\"code\":\"walk_batch_missing\",\"detail\":\"Sealed batch not found: 95001083-9a28-416f-9c83-81f73f6a325e\",\"request_id\":\"c32f0bb89b354d818658f70e2d586883\"}"
+    },
+    {
+      "name": "seal batch H",
+      "ok": true,
+      "detail": "{\"id\":\"a484abc8-2381-4cbd-b7c3-1d8f93b80f1b\",\"name\":\"e2e-h-19cae333\",\"checksum\":\"2b044d655c9240dbb1aa5077dbb8705147bc9bee241533defafacb08735b8005\",\"pair_count\":16,\"model_version\":\"approved-clarity-v1\""
+    },
+    {
+      "name": "seal batch D",
+      "ok": true,
+      "detail": "{\"id\":\"399ba3e2-d70c-4458-a9cc-f501268fb486\",\"name\":\"e2e-d-19cae333\",\"checksum\":\"96013fb5b54c8947e1e1c35b487cc4fe43944902cbe60ef447516e1db7a67279\",\"pair_count\":14,\"model_version\":\"approved-clarity-v1\""
+    },
+    {
+      "name": "seal batch SA",
+      "ok": true,
+      "detail": "{\"id\":\"b819fecf-e58c-4979-9747-b7b4600881fd\",\"name\":\"e2e-sa-19cae333\",\"checksum\":\"595f33c8a1292907d88ee7a89ee6edec9708ff10c7f77b8db25164c6e3b395db\",\"pair_count\":24,\"model_version\":\"approved-clarity-v1"
+    },
+    {
+      "name": "seal batch SB",
+      "ok": true,
+      "detail": "{\"id\":\"9eeb8599-493a-4157-9c64-8d8e9bb727ad\",\"name\":\"e2e-sb-19cae333\",\"checksum\":\"005f2d2df9a10d1594f6065663b790a9ec3f87459b88015d6df0abddfb0e9857\",\"pair_count\":24,\"model_version\":\"approved-clarity-v1"
+    },
+    {
+      "name": "seal batch CX",
+      "ok": true,
+      "detail": "{\"id\":\"a3864151-6739-4b15-b363-ae28c47899a0\",\"name\":\"e2e-cx-19cae333\",\"checksum\":\"f372c67d476dba9dfd53fb8dc478f3d39ee194e4e20f8b1ff67fcd33e908a230\",\"pair_count\":12,\"model_version\":\"approved-clarity-v1"
+    },
+    {
+      "name": "seal batch CY",
+      "ok": true,
+      "detail": "{\"id\":\"e9aabc50-9790-40c2-b7cf-b5e1cd775108\",\"name\":\"e2e-cy-19cae333\",\"checksum\":\"b99f76bd9d167b7b6201fd0abc0d298512fd080ff3c06484a97a23386055522f\",\"pair_count\":12,\"model_version\":\"approved-clarity-v1"
+    },
+    {
+      "name": "seal batch CH",
+      "ok": true,
+      "detail": "{\"id\":\"7d6d785b-af88-4394-b867-8db0e5e3c076\",\"name\":\"e2e-ch-19cae333\",\"checksum\":\"21c0b5e979af52f87150bf301cb1d0d1e35d71081b96ce1f261bd21feb9f474b\",\"pair_count\":12,\"model_version\":\"approved-clarity-v1"
+    },
+    {
+      "name": "seal batch SC",
+      "ok": true,
+      "detail": "{\"id\":\"cb60c999-9747-4866-9d72-3820893083fb\",\"name\":\"e2e-sc-19cae333\",\"checksum\":\"3a06a6350b3d87fdd4d92a1e3e8d60d2949a60e7052540de6d04be3fa4362535\",\"pair_count\":24,\"model_version\":\"approved-clarity-v1"
+    },
+    {
+      "name": "real batch + missing budget session -> 404 walk_session_missing",
+      "ok": true,
+      "detail": "{\"code\":\"walk_session_missing\",\"detail\":\"Set the night false-stop budget (session) before unsealing a batch.\",\"request_id\":\"7ab94de8f7ef432496508d47645a65d7\"}"
+    },
+    {
+      "name": "failed session lookup leaves batch sealed",
+      "ok": true,
+      "detail": "{\"id\":\"e9aabc50-9790-40c2-b7cf-b5e1cd775108\",\"name\":\"e2e-cy-19cae333\",\"checksum\":\"b99f76bd9d167b7b6201fd0abc0d298512fd080ff3c06484a97a23386055522f\",\"p"
+    },
+    {
+      "name": "duplicate seal same content returns same batch",
+      "ok": true,
+      "detail": "{\"id\":\"a484abc8-2381-4cbd-b7c3-1d8f93b80f1b\",\"name\":\"e2e-h-19cae333\",\"checksum\":\"2b044d655c9240dbb1aa5077dbb8705147bc9bee241533defafacb08735b8005\",\"pair_count\":16,\"model_version\":\"approved-clarity-v1\""
+    },
+    {
+      "name": "same name different content -> 409",
+      "ok": true,
+      "detail": "{\"code\":\"batch_name_conflict\",\"detail\":\"That batch name already seals different paired readings.\",\"request_id\":\"df6175ca2f5b4dcba799780f8a26d670\"}"
+    },
+    {
+      "name": "healthy batch early check -> continue 201",
+      "ok": true,
+      "detail": "{\"id\":\"461a2e8d-8e10-4045-8320-d6e04e540faf\",\"session_id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"completed\",\"alpha\":0.01,\"alpha_charged\":0.01,\"decision\":\"continue\",\"verdict\":\"within_expected\",\"significant\":false,\"batch_ids\":[\"a484abc8-2381-4cbd-b"
+    },
+    {
+      "name": "degraded batch early check -> stop",
+      "ok": true,
+      "detail": "{\"id\":\"9cc2132b-1078-4053-a957-d09975b6be81\",\"session_id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"completed\",\"alpha\":0.01,\"alpha_charged\":0.01,\"decision\":\"stop\",\"verdict\":\"rear_degraded\",\"significant\":true,\"batch_ids\":[\"399ba3e2-d70c-4458-a9cc-f50"
+    },
+    {
+      "name": "session A consumed 0.02 after two charges",
+      "ok": true,
+      "detail": "{\"id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"name\":\"e2e-wt-A-19cae333\",\"alpha_budget\":0.05,\"alpha_per_test\":null,\"planned_batches\":null,\"alpha_consumed\":0.02,\"alpha_remaining\":0.03,\"status\":\"open\",\"r"
+    },
+    {
+      "name": "retry same inspection replays original 200",
+      "ok": true,
+      "detail": "{\"id\":\"9cc2132b-1078-4053-a957-d09975b6be81\",\"session_id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"completed\",\"alpha\":0.01,\"alpha_charged\":0.01,\"decision\":\"stop\",\"verdict\":\"rear_degraded\",\"significant\":true,\"batch_ids\":[\"399ba3e2-d70c-4458-a9cc-f50"
+    },
+    {
+      "name": "GET verdict reads original decision",
+      "ok": true,
+      "detail": "{\"id\":\"9cc2132b-1078-4053-a957-d09975b6be81\",\"session_id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"completed\",\"alpha\":0.01,\"alpha_charged\":0.01,\"dec"
+    },
+    {
+      "name": "retry did not charge budget again (still 0.02)",
+      "ok": true,
+      "detail": "{\"id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"name\":\"e2e-wt-A-19cae333\",\"alpha_budget\":0.05,\"alpha_per_test\":null,\"planned_batches\":null,\"alpha_consumed\":0.02,\"alpha_remaining\":0.03,\"status\":\"open\",\"r"
+    },
+    {
+      "name": "all 8 concurrent unseals returned 2xx",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "concurrent same-batch unseal yields exactly one verdict id",
+      "ok": true,
+      "detail": "{'272e6ea1-8994-4a25-97ea-dbcc10d777ae'}"
+    },
+    {
+      "name": "exactly one first judgment and seven replays",
+      "ok": true,
+      "detail": "[False, True, True, True, True, True, True, True]"
+    },
+    {
+      "name": "concurrent verdict is a real sign-test result",
+      "ok": true,
+      "detail": "continue"
+    },
+    {
+      "name": "race charged exactly one additional alpha (A=0.03)",
+      "ok": true,
+      "detail": "consumed_a=0.03"
+    },
+    {
+      "name": "splicing opened batch into new test -> 409",
+      "ok": true,
+      "detail": "{\"code\":\"batch_already_opened\",\"detail\":\"These batches include readings already unsealed in another inspection; opened readings cannot be spliced into a new test.\",\"request_id\":\"cda16af25e474b17a06493c507ddbf2d\"}"
+    },
+    {
+      "name": "repeat unseal of opened batch returns original verdict",
+      "ok": true,
+      "detail": "{\"id\":\"272e6ea1-8994-4a25-97ea-dbcc10d777ae\",\"session_id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"completed\",\"alpha\":0.01,\"alpha_charged\":0.01,\"decision\":\"continue\",\"verdict\":\"within_expected\",\"sig"
+    },
+    {
+      "name": "cancel inspection order 200",
+      "ok": true,
+      "detail": "{\"id\":\"9cc2132b-1078-4053-a957-d09975b6be81\",\"session_id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"cancelled\",\"alpha\":0.01,\"alpha_charged\":0.01,\"decision\":\"stop\",\"verdict\":\"rear_degraded\",\"significa"
+    },
+    {
+      "name": "cancelled order keeps original verdict readable",
+      "ok": true,
+      "detail": "{\"id\":\"9cc2132b-1078-4053-a957-d09975b6be81\",\"session_id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"cancelled\",\"alpha\":0.01,\"alpha_charged\":0.01,\"dec"
+    },
+    {
+      "name": "cancelling inspection does not refund budget",
+      "ok": true,
+      "detail": "0.03 -> 0.03"
+    },
+    {
+      "name": "cancel session (budget order) returns no refund",
+      "ok": true,
+      "detail": "{\"id\":\"811b4c60-b74d-4a4e-9d2d-ce515f04c689\",\"name\":\"e2e-wt-A-19cae333\",\"alpha_budget\":0.05,\"alpha_per_test\":null,\"planned_batches\":null,\"alpha_consumed\":0.03,\"alpha_remaining\":0.02,\"status\":\"cancelled\",\"request_key\":null,\"created_at\":\"2026-12-07T01:"
+    },
+    {
+      "name": "unseal on cancelled session -> 409",
+      "ok": true,
+      "detail": "{\"code\":\"session_not_open\",\"detail\":\"Budget session is cancelled; no new unseal is allowed.\",\"request_id\":\"613f0fb423264e2a97ba3676a36505f5\"}"
+    },
+    {
+      "name": "alias path /api/walk-batches unseals healthy CH -> continue",
+      "ok": true,
+      "detail": "{\"id\":\"ff9b93fb-0f47-4125-9eb3-1346f44eded3\",\"session_id\":\"561ab70c-fa45-4ec8-89e6-90b47d1fe5ae\",\"kind\":\"single\",\"mode\":\"early_single_batch\",\"status\":\"completed\",\"alpha\":0.01,\"alpha_charged\":0.01,\"decision\":\"continue\",\"verdict\":\"within_expected\",\"significant\":false,\"batch_ids\":[\"7d6d785b-af88-4394-b"
+    },
+    {
+      "name": "session B consumed exactly 0.01",
+      "ok": true,
+      "detail": "0.01"
+    },
+    {
+      "name": "pooled small-drop batches -> stop (power gain)",
+      "ok": true,
+      "detail": "{\"id\":\"a3d9378d-c230-4e08-8ca6-1521857c9aea\",\"session_id\":\"ea3ad404-d631-4272-bd09-e60d85fe0b53\",\"kind\":\"pooled\",\"mode\":\"pooled_return_venue\",\"status\":\"completed\",\"alpha\":0.05,\"alpha_charged\":0.05,\"decision\":\"stop\",\"verdict\":\"rear_degraded\",\"significant\":true,\"batch_ids\":[\"b819fecf-e58c-4979-9747-b7b4600881fd\",\"9eeb8599-493a-4157-9c64-8d8e9bb727ad\"],\"note\":null,\"replayed\":false,\"charged\":true,\"cre"
+    },
+    {
+      "name": "pooled retry replays same verdict",
+      "ok": true,
+      "detail": "{\"id\":\"a3d9378d-c230-4e08-8ca6-1521857c9aea\",\"session_id\":\"ea3ad404-d631-4272-bd09-e60d85fe0b53\",\"kind\":\"pooled\",\"mode\":\"pooled_return_venue\",\"status\":\"completed\",\"alpha\":0.05,\"alpha_charged\":0.05,\"de"
+    },
+    {
+      "name": "pooled inspection cancel keeps charge",
+      "ok": true,
+      "detail": "{\"id\":\"a3d9378d-c230-4e08-8ca6-1521857c9aea\",\"session_id\":\"ea3ad404-d631-4272-bd09-e60d85fe0b53\",\"kind\":\"pooled\",\"mode\":\"pooled_return_venue\",\"status\":\"cancelled\",\"alpha\":0.05,\"alpha_charged\":0.05,\"de"
+    },
+    {
+      "name": "session C consumed exactly 0.05 once",
+      "ok": true,
+      "detail": "0.05"
+    },
+    {
+      "name": "budget cap blocks further unseal -> 409 exhausted",
+      "ok": true,
+      "detail": "{\"code\":\"false_stop_budget_exhausted\",\"detail\":\"False-stop budget exhausted: budget=0.0500, consumed=0.0500, requested=0.0100, remaining=0.0000.\",\"request_id\":\"f4656400d9ef4a8584d3f72017591ea5\"}"
+    },
+    {
+      "name": "rejected batch remains sealed",
+      "ok": true,
+      "detail": "{\"id\":\"e9aabc50-9790-40c2-b7cf-b5e1cd775108\",\"name\":\"e2e-cy-19cae333\",\"checksum\":\"b99f76bd9d167b7b6201fd0abc0d298512fd080ff3c06484a97a23386055522f\",\"pair_count\":12,\"model_version\":\"approved-clarity-v1"
+    },
+    {
+      "name": "reader can list sessions",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "reader cannot create session -> 403",
+      "ok": true,
+      "detail": "403"
+    },
+    {
+      "name": "reviewer can list inspections",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "reviewer cannot seal batches -> 403",
+      "ok": true,
+      "detail": "403"
+    },
+    {
+      "name": "anonymous inspections list -> 401",
+      "ok": true,
+      "detail": "401"
+    },
+    {
+      "name": "PG: CX has exactly one inspection link",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "PG: race inspection has exactly one charge",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "PG: no session exceeds its budget cap",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "PG: budget-rejected CY stays sealed",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "PG: walkthrough audit events recorded",
+      "ok": true,
+      "detail": "69"
+    },
+    {
+      "name": "PG: unique(batch_id) ledger index present",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "PG: pooled inspection has exactly one charge despite retries/cancel",
+      "ok": true,
+      "detail": "1"
+    }
+  ]
+}
